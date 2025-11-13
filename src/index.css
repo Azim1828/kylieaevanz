@@ -1,0 +1,57 @@
+/* Import a classic, elegant serif and display font */
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Old+Standard+TT:wght@400;700&display=swap");
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Old Standard TT", serif;
+  --font-display: "Cinzel Decorative", serif;
+
+  /* Elegant monochrome palette */
+  --color-background: #f6f5f2; /* soft warm white paper tone */
+  --color-foreground: #1a1a1a; /* deep black text */
+
+  /* Card and popover surfaces */
+  --color-card: #ffffff;
+  --color-card-foreground: #1a1a1a;
+
+  --color-popover: #ffffff;
+  --color-popover-foreground: #1a1a1a;
+
+  /* Brand tones inspired by the logo’s ink-like aesthetic */
+  --color-primary: #1a1a1a; /* black ink */
+  --color-primary-foreground: #ffffff;
+
+  --color-secondary: #5a4a42; /* subtle vintage brownish-black for accent */
+  --color-secondary-foreground: #ffffff;
+
+  /* Muted & accent tones */
+  --color-muted: #d7d2cc; /* warm parchment gray */
+  --color-muted-foreground: #3a3a3a;
+
+  --color-accent: #8c7a6b; /* aged ink accent */
+  --color-accent-foreground: #ffffff;
+
+  /* Border and inputs */
+  --color-border: #d7d2cc;
+  --color-input: #d7d2cc;
+  --color-ring: #5a4a42;
+
+  /* Rounded edges (keep subtle for elegant look) */
+  --radius: 0.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display text-foreground;
+  }
+}
